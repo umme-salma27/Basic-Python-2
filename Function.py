@@ -9,5 +9,9 @@ def sum(a,b):
     return total
 sum(10,40)
 
+def square(a):
+    print("Square =", a * a)
+
+square(5)
 
 
